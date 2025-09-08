@@ -1,0 +1,1133 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+
+		"use strict"
+
+		a = 100;
+		console.log(a);
+		var a;  //all declarations by default moves to top of script is called Hoisting.
+
+	</script>
+
+</body>
+</html> -->
+
+
+
+<!-- <!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+
+		var salary = 200;
+		var salary = 100; //we can redeclare variable as well as we can reassign value also.
+
+		console.log(salary);
+
+	</script>
+
+</body>
+</html> -->
+
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+
+		let salary = 200;
+		    salary = 100; //we cannot redeclare variable but we can reassign value.
+
+		console.log(salary);
+		
+	</script>
+
+</body>
+</html> -->
+
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+
+		const cn = "Riyality"; // we cannot redeclare variable as well as we cannot reassign value.
+
+		console.log(cn);
+		
+	</script>
+
+</body>
+</html> -->
+
+
+
+
+<!-- <!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+
+		a = 100;
+		console.log(a);
+		let a ; // Cannot access 'a' before initialization.
+
+	</script>
+
+</body>
+</html> -->
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+
+		function show() {
+			if(true){
+				var a = 100;  // function level scope
+			}
+			console.log(a);  // 100
+		}
+		show();
+
+
+		function view() {
+			if(true){
+				let a = 200; // block level scope
+			}
+			console.log(a);  // a is not defined
+		}
+		view();
+
+	</script>
+
+</body>
+</html> -->
+
+
+
+
+<!-- <!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+
+		function show(a = 1) {  // defauit parameter
+			console.log(a*100);  
+		}
+		show(10); // 1000
+
+	</script>
+
+</body>
+</html> -->
+
+
+
+<!-- <!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+
+		function show(a = 1) {  // defauit parameter
+			console.log(a*100);  
+		}
+		show(); // 100
+
+	</script>
+
+</body>
+</html> -->
+
+
+<!-- 
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+
+		var arr = [10,20,30,40];
+		var arr1 = [50,60,70,80];
+
+		var arr2 = [...arr,...arr1]; // spread operator
+
+	    console.log(arr2);
+
+	</script>
+
+</body>
+</html> -->
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+
+		function addition(a,b,c) {
+
+			var arr = [a,b,c];
+			var sum = 0;
+
+			for(i = 0; i<arr.length;i++){
+				sum = sum+arr[i]
+			}
+
+			console.log(sum);
+		}
+
+		addition(100,200,300);
+
+	</script>
+
+</body>
+</html> -->
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+
+		function addition(...arr) {  // Rest Operator
+ 
+			var sum = 0;
+
+			for(i = 0; i<arr.length;i++){
+				sum = sum+arr[i]
+			}
+
+			console.log(sum);
+		}
+
+		addition(10,20,30,40,90,86,99,55,22,33,88,7);
+
+	</script>
+
+</body>
+</html> -->
+
+
+<!-- 
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+
+		function addition(...arr) {  // Rest Operator
+
+			console.log(...arr);  // Spread Operator
+
+		}
+
+		addition(10,20,30,40,90,86,99,55,22,33,88,7);
+
+	</script>
+
+</body>
+</html> -->
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+
+		function addition(a,b,c,...arr) {  // Rest Operator
+
+			console.log(a,b,c);  // 10,20,30
+			console.log(arr)  //[11,22,33,44]
+			
+		}
+
+		addition(10,20,30,11,22,33,44);
+
+	</script>
+
+</body>
+</html> -->
+
+
+<!-- 
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+
+		function addition(...arr,a) {  // Rest Operator
+
+			console.log(a);  // nothing
+			console.log(arr)  //[10,20,30,11,22,33,44]
+			
+		}
+
+		addition(10,20,30,11,22,33,44);
+
+	</script>
+
+</body>
+</html> -->
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+
+		var arr = [10,20,30,55,33]
+
+		var[a,b,c,...d] = arr;
+
+		console.log(d); // [55,33]
+
+	</script>
+
+</body>
+</html> -->
+
+
+<!-- 
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+
+		function show() {
+			console.log("Normal function")
+		}
+
+		show();
+
+		let view = () => {
+			console.log("Arrow function")
+		}
+
+		view();
+
+	</script>
+
+</body>
+</html> -->
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+
+		function show(a) {
+			console.log(a)
+		}
+
+		show(20);
+
+		let view = (a) => {
+			console.log(a)
+		}
+
+		view(10);
+		
+	</script>
+
+</body>
+</html> -->
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+
+		function show(a) {
+			return a+200;
+		}
+
+		var c = show(20);
+		console.log(c)
+		
+		let view = a => {
+			return a+100;
+		}
+
+		var b = view(10);
+		console.log(b)
+		
+	</script>
+
+</body>
+</html> -->
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+
+		function show(a) {
+			return a+200;
+		}
+
+		var c = show(20);
+		console.log(c)
+		
+		let view = a =>  a+100;
+
+		var b = view(100);
+		console.log(b)
+		
+	</script>
+
+</body>
+</html> -->
+
+
+
+
+<!-- <!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+
+		 show();  //Normal
+			
+			function show() {
+				console.log("Noraml")
+			}
+
+			view(); // Cannot access 'view' before initialization
+			let view = a => console.log("Arrow");
+
+	</script>
+
+</body>
+</html> -->
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+			
+			function show() {
+				console.log(arguments); // [20,30,40]
+			}
+
+			show(20,30,40);
+
+			let view = a => console.log(arguments);  //arguments is not defined
+			view(10,20,30);
+
+	</script>
+
+</body>
+</html> -->
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<button id="btn">Click Here</button>
+	<h1 id="head">Heading</h1>
+
+	<script>
+			
+			function show() {
+				console.log(this); // this keyword contains current Element/object
+			}
+
+			var head = document.getElementById("head");
+			head.addEventListener("click",show);
+			
+	</script>
+
+</body>
+</html> -->
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<button id="btn">Click Here</button>
+	<h1 id="head">Heading</h1>
+
+	<script>
+			// in arrow this is not bind with current element
+			let view = a => console.log(this); // this always contains window object 
+
+			var head = document.getElementById("head");
+			head.addEventListener("click",view);
+			
+	</script>
+
+</body>
+</html> -->
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+			
+			var arr = [10,20,30,40,50,60];
+
+			for (let i = 0; i < arr.length; i++) {
+				console.log(arr[i])
+			}
+
+			arr.forEach(function (v) {
+				console.log(v)
+			})
+			
+	</script> 
+
+</body>
+</html> -->
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+			
+			var arr = [10,20,30,40,50,60];
+
+			arr.forEach(function (v) {
+				console.log(v)
+			});
+
+			arr.forEach( v => console.log(v) );
+			
+	</script> 
+
+</body>
+</html>  -->
+
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+			
+			var arr = [10,20,30,40,50,60];
+
+			var arr1 = arr.filter( value => value > 30);
+			console.log(arr1);  // [40,50,60]
+
+			
+	</script> 
+
+</body>
+</html> --> 
+
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+			
+			var arr = [10,20,30,40,50,60];
+
+			var arr1 = arr.some( value => value > 30);
+			console.log(arr1);  // true
+
+			
+	</script> 
+
+</body>
+</html> -->
+
+
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+			
+			var arr = [10,20,30,40,50,60];
+
+			var arr1 = arr.every( value => value > 30);
+			console.log(arr1);  // false
+
+			
+	</script> 
+
+</body>
+</html> -->
+
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+			
+			var arr = [10,88,20,30,40,50,60];
+
+			var arr1 = arr.find( value => value > 30);
+			console.log(arr1);  // 88
+
+			
+	</script> 
+
+</body>
+</html> -->
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+			
+			var arr = [10,88,20,30,40,50,60];
+
+			var arr1 = arr.findIndex( value => value > 30);
+			console.log(arr1);  //  Index 1
+
+			
+	</script> 
+
+</body>
+</html> -->
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+			
+			var arr = [10,88,20,30,40,50,60];
+
+			var arr1 = arr.includes(66);
+			console.log(arr1);  // true
+
+			
+	</script> 
+
+</body>
+</html> -->
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+			
+			var arr = [10,88,20,30,40,50,60];
+
+			var arr1 = arr.includes(22);
+			console.log(arr1);  // false
+
+			
+	</script> 
+
+</body>
+</html> -->
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+			
+			var s = 2000;
+
+			var a = "Family: A family is a group "+ s +"of two or more persons related by birth, marriage, or adoption who live together; all such related persons are considered as members of one family. For instance, if an older married couple, their daughter and her husband and two children, and the older couple's nephew all lived in the same house or apartment; they would all be considered members of a single family."
+
+			console.log(a);
+			
+	</script> 
+
+</body>
+</html> -->
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+			
+			var s = 2000;
+
+			var a = Family: A family is a group ${s} of two or more persons related by birth, marriage, or adoption who live together; all such related persons are considered as members of one family. For instance, if an older married couple, their daughter and her husband and two children.
+
+			console.log(a);
+			
+	</script> 
+
+</body>
+</html> -->
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+			
+			var id = 100;
+			var name = "Sam";
+			var sal = 1000;
+
+			// Object literal Enhancement 
+			var obj = {id,name,sal};
+			console.log(obj);
+			
+	</script> 
+
+</body>
+</html> -->
+
+
+
+<!-- 
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+			
+			var arr = [10,20,30,10,20,35,69,76,55];
+			var arr1 = [];
+
+			for (let i = 0; i < arr.length; i++) {
+
+				var rs = arr1.includes(arr[i]);
+
+				if(rs == false) {
+					arr1.push(arr[i])
+				}
+			}
+
+			console.log(arr);
+			console.log(arr1);
+		
+	</script> 
+
+</body>
+</html> -->
+
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+			
+			var arr = [10,20,30,10,20,35,69,76,55];
+			
+			var s = new Set(arr); // remove duplicates
+
+			console.log(arr);
+			console.log(s);
+		
+	</script> 
+
+</body>
+</html> -->
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+			
+			class Student{
+
+				constructor(id,name,age){
+					this.id = id;
+					this.name = name;
+					this.age = age;
+				}
+			}
+
+			var s = new Student(106,"Sameer",40);
+
+			console.log(s);
+	</script> 
+
+</body>
+</html> -->
+
+
+
+
+<!-- <!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+			
+			class Parent{
+
+				constructor(pName){
+					this.pName = pName;
+				}
+			}
+
+			class Child extends Parent{
+
+				constructor(cName){
+					super("Sam")
+					this.cName = cName;
+				}
+			}
+
+			var c = new Child("Sameer");
+
+			console.log(c.cName);
+			console.log(c.pName);
+
+	</script> 
+
+</body>
+</html> -->
+
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+			
+			class GrandParent{
+
+				constructor(gName){
+					this.gName = gName;
+				}
+			}
+
+			class Parent extends GrandParent{
+
+				constructor(pName){
+					super("Shyam")
+					this.pName = pName;
+				}
+			}
+
+			class Child extends Parent{
+
+				constructor(cName){
+					super("Sam")
+					this.cName = cName;
+				}
+			}
+
+			var c = new Child("Sameer");
+			
+			console.log(c.cName);
+			console.log(c.pName);
+			console.log(c.gName);
+
+	</script> 
+
+</body>
+</html>

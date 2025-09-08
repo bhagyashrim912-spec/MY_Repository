@@ -1,0 +1,294 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<button onclick="change()">Set CSS</button>
+	<div id="box">
+		<h1 id="head">Heading</h1>
+	</div>
+
+	<script type="text/javascript">
+		
+		function change(){
+			var box = document.getElementById("box");
+			box.style.width = "380px";
+			box.style.height = "200px";
+			box.style.border = "2px solid black";
+			box.style.margin = "30px";
+
+			var h1 = document.getElementById("head");
+			h1.style.fontsize = "50px";
+		}
+	</script>
+
+</body>
+</html> -->
+
+
+
+
+<!-- <!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+
+	<style type="text/css">
+		#box{
+			border: 2px solid red;
+			width: 250px;
+			height: 230px;
+			margin-top: 20px;
+		}
+	</style>
+</head>
+<body>
+ 
+	<input type="text" placeholder="Enter radius" id="radius">
+	<button onclick="change()">Set CSS</button>
+
+	<div id="box"><div>
+
+	<script type="text/javascript">
+		
+		function change(){
+			var radius = document.getElementById("radius").value;
+			document.getElementById("box").style.borderRadius = radius;
+			}
+	</script>
+
+</body>
+</html> -->
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+
+	<style type="text/css">
+		#box{
+			border: 2px solid red;
+			width: 250px;
+			height: 230px;
+			margin-top: 20px;
+		}
+	</style>
+</head>
+<body>
+ 
+	<input type="text" onkeyup="change()" placeholder="Enter radius" id="radius">
+
+	<div id="box"><div>
+
+	<script type="text/javascript">
+		
+		function change(){
+			var radius = document.getElementById("radius").value;
+			document.getElementById("box").style.borderRadius = radius;
+			}
+	</script>
+
+</body>
+</html> -->
+
+
+
+
+
+<!-- <!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+	<style type="text/css">
+		#li4{
+			color: red;
+		}
+	</style>
+</head>
+<body>
+	<div>
+		<ul id="list">
+			<li>Shyam</li>
+			<li>Sam</li>
+			<li>Sameer</li>
+			<li id="li4">Sita</li>
+			<li>Gita</li>
+		</ul>
+	</div>
+
+	<script type="text/javascript">
+
+		var a = document.getElementById("li4");
+		var b =a.parentElement;
+
+		console.log(b);
+
+	</script>
+
+</body>
+</html> -->
+
+
+
+
+<!-- <!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+	<style type="text/css">
+		#li4{
+			color: red;
+		}
+	</style>
+</head>
+<body>
+	<div>
+		<ul id="list">
+			<li>Shyam</li>
+			<li>Sam</li>
+			<li>Sameer</li>
+			<li id="li4">Sita</li>
+			<li>Gita</li>
+		</ul>
+	</div>
+
+	<script type="text/javascript">
+
+		var a = document.getElementById("list");
+		var b =a.children;
+
+		console.log(b);
+
+	</script>
+
+</body>
+</html>
+ -->
+
+
+
+<!-- <!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+	<style type="text/css">
+		#li4{
+			color: green;
+		}
+	</style>
+</head>
+<body>
+	<div>
+		<ul id="list">
+			<li>Shyam</li>
+			<li>Sam</li>
+			<li>Sameer</li>
+			<li id="li4">Sita</li>
+			<li>Gita</li>
+		</ul>
+	</div>
+
+	<script type="text/javascript">
+
+		var a = document.getElementById("list");
+		var b =a.children[1].innerHTML;
+
+		console.log(b);
+
+	</script>
+
+</body>
+</html> -->
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+	<style type="text/css">
+		#li4{
+			color: hotpink;
+		}
+	</style>
+</head>
+<body>
+	<div>
+		<ul id="list">
+			<li>Shyam</li>
+			<li>Sam</li>
+			<li>Sameer</li>
+			<li id="li4">Sita</li>
+			<li>Gita</li>
+		</ul>
+	</div>
+
+	<script type="text/javascript">
+
+		var a = document.getElementById("li4");
+		var b =a.nextElementSibling.innerHTML;
+
+		console.log(b);
+
+	</script>
+
+</body>
+</html> 
+
+
+
+
+<!-- <!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+	<style type="text/css">
+		#li4{
+			color: hotpink;
+		}
+	</style>
+</head>
+<body>
+	<div>
+		<ul id="list">
+			<li>Shyam</li>
+			<li>Sam</li>
+			<li>Sameer</li>
+			<li id="li4">Sita</li>
+			<li>Gita</li>
+		</ul>
+	</div>
+
+	<script type="text/javascript">
+
+		var a = document.getElementById("li4");
+		var b =a.previousElementSibling.innerHTML;
+
+		console.log(b);
+
+	</script>
+
+</body>
+</html> -->

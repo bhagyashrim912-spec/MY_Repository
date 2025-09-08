@@ -1,0 +1,99 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+	<script type="text/javascript">
+		
+		var a = prompt("Enter any number")
+		console.log(a);
+
+		if (a % 2 == 0){
+			console.log("Number is even");
+		}
+
+		else {
+			console.log("Number is odd");
+		}
+	</script>
+
+</body>
+</html>
+
+ -->
+
+
+
+ <!-- <!DOCTYPE html>
+ <html>
+ <head>
+ 	<meta charset="utf-8">
+ 	<meta name="viewport" content="width=device-width, initial-scale=1">
+ 	<title></title>
+ </head>
+ <body>
+ 	<script type="text/javascript">
+ 		
+ 		var a = prompt("Enter any number");
+ 		console.log(a);
+
+ 		if(a > 0){
+ 		console.log("Number is positive");
+ 		}
+
+ 		else if(a == 0){
+ 		console.log("Number is exactly zero");
+ 	   }
+
+ 		else{
+ 		console.log("Number is negative");
+ 	  }
+
+ 	</script>
+ 
+ </body>
+ </html> -->
+
+
+
+
+ <!DOCTYPE html>
+ <html>
+ <head>
+ 	<meta charset="utf-8">
+ 	<meta name="viewport" content="width=device-width, initial-scale=1">
+ 	<title></title>
+ </head>
+ <body>
+ 	<script type="text/javascript">
+ 		
+ 		function calculateTicketPrice(age,isweekend){
+ 			let price;
+
+ 			if(age < 12){
+ 				price= isweekend ? 120: 100;
+ 			}
+
+ 			else if(age >= 12 && age <=59){
+ 				price= isweekend ? 180: 150;
+ 			}
+
+ 			else if(age >= 60){
+ 				price= isweekend ? 150: 120;
+ 			}
+ 			return price;
+ 		}
+ 		let age =parseInt(prompt("Enter your Age:"));
+ 		let isweekend=prompt("It is weekend?(true for weekend, false for weekday)")==='true';
+
+ 		let ticketprice = calculateTicketPrice(age,isweekend);
+
+ 		alert("The ticket price is RS"+ticketprice);
+ 		
+ 	</script>
+ 
+ </body>
+ </html>

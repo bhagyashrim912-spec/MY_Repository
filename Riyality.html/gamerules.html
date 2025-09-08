@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<title></title>
+	<a href="gamerules1.html">
+
+	<style type="text/css">
+		body {
+  font-family: 'Arial', sans-serif;
+  background: #f0f0f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+   background: url(https://miro.medium.com/v2/resize:fit:1000/0*pwDqZoXvHo79MoT7.png);
+}
+
+.game-container {
+  background: white;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  text-align: center;
+  width: 300px;
+}
+
+.choices {
+  margin: 1rem 0;
+}
+
+.choice {
+  font-size: 1rem;
+  padding: 0.5rem 1rem;
+  margin: 0.3rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #007bff;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.choice:hover {
+  background-color: #0056b3;
+}
+
+.result {
+  margin-top: 1rem;
+}
+
+ button{
+	padding: 7px 30px 7px 30px;
+	font-size: 18px;
+	color: green;
+	border-radius: 20px;
+}
+
+
+	</style>
+
+
+</head>
+<body>
+
+    <div class="game-container">
+    <h1>Rules For Rock Paper Scissors</h1>
+    <div class="choices">
+      <button class="choice" data-choice="rock">🪨 Rock</button>
+      <button class="choice" data-choice="paper">📄 Paper</button>
+      <button class="choice" data-choice="scissors">✂️ Scissors</button>
+    </div>
+    <div class="result">
+      <p id="player-choice">You chose: Paper </p>
+      <p id="computer-choice">Computer chose:Rock </p>
+      <h2 id="winner">Winner: paper</h2>
+      <h3>Paper covers Rock</h3>
+      <button onclick="goNext()">Next</button>
+    </div>
+  </div>
+
+
+ 
+
+
+</body>
+</html>
